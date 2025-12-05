@@ -1,5 +1,7 @@
 # Vulnerable Web Application - Educational Project
 
+**NUIT D'INFO 2025**
+
 ## ⚠️ DISCLAIMER - EDUCATIONAL USE ONLY
 
 This project is designed **EXCLUSIVELY FOR EDUCATIONAL PURPOSES** to demonstrate web application security vulnerabilities and teach secure coding practices.
