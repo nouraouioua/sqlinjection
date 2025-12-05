@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vulnerable Login System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        
+        <div class="login-box">
+            <h1>User Login System</h1>
+            <p class="subtitle">Test your SQL injection skills</p>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" 
+                           id="username" 
+                           name="username" 
+                           placeholder="Enter username" 
+                           autocomplete="off"
+                           required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" 
+                           id="password" 
+                           name="password" 
+                           placeholder="Enter password"
+                           autocomplete="off" 
+                           >
+                </div>
+                
+                <button type="submit" class="btn-login">Login</button>
+            </form>
+            
+            <div id="result" class="result hidden"></div>
+            
+            <div class="hints">
+                <h3>Sample Users:</h3>
+                <ul>
+                    <li><code>admin</code> / <code>super_secret_password_123</code></li>
+                    <li><code>john</code> / <code>password123</code></li>
+                    <li><code>alice</code> / <code>alice2023</code></li>
+                    <li><code>bob</code> / <code>bobsecure</code></li>
+                </ul>
+                <p class="hint-text">SQL Injection Examples:</p>
+                <ul>
+                    <li>Username: <code>admin'-- </code> (note the space after --)</li>
+                    <li>Username: <code>admin' OR '1'='1</code></li>
+                    <li>Username: <code>' OR 1=1-- </code></li>
+                </ul>
+            </div>
+        </div>
+        
+    
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
